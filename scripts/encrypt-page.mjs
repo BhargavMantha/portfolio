@@ -56,8 +56,9 @@ const PAGES = {
     source: 'home-source',
     out: 'public/home',
     skey: 'vanya-home-key',
-    themeColor: '#1f1e1c',
-    iconColor: '8d8f92',
+    theme: 'scripts/themes/home-gate.html',
+    themeColor: '#0a0f1a',
+    iconColor: '60a5fa',
   },
   'home-sheet': {
     title: 'Vanya · design sheet',
